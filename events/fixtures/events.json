@@ -1,0 +1,52 @@
+[
+  {
+    "model": "events.event",
+    "pk": 6,
+    "fields": {
+      "title": "Python Full Stack Bootcamp",
+      "date": "2025-09-12T09:30:00Z",
+      "organizer": 1,
+      "description": "A 5-day intensive bootcamp covering Django, REST APIs, React, and deployment on cloud platforms. Hands-on projects included."
+    }
+  },
+  {
+    "model": "events.event",
+    "pk": 7,
+    "fields": {
+      "title": "Django REST API Workshop",
+      "date": "2025-09-18T14:00:00Z",
+      "organizer": 1,
+      "description": "Learn to build REST APIs with Django REST Framework. Covers authentication, serializers, and best practices."
+    }
+  },
+  {
+    "model": "events.event",
+    "pk": 8,
+    "fields": {
+      "title": "React for Python Developers",
+      "date": "2025-09-22T17:00:00Z",
+      "organizer": 1,
+      "description": "A practical session to help Python developers get comfortable with React for building modern UIs with Django backends."
+    }
+  },
+  {
+    "model": "events.event",
+    "pk": 9,
+    "fields": {
+      "title": "Dockerize Your Django App",
+      "date": "2025-09-28T15:00:00Z",
+      "organizer": 1,
+      "description": "Workshop on containerizing Django applications with Docker and deploying to AWS/GCP."
+    }
+  },
+  {
+    "model": "events.event",
+    "pk": 10,
+    "fields": {
+      "title": "Full Stack Developer Career Guide",
+      "date": "2025-10-02T11:00:00Z",
+      "organizer": 1,
+      "description": "Expert panel discussion on becoming a Python full stack developer, covering required skills, career paths, and interview prep."
+    }
+  }
+]

@@ -1,0 +1,38 @@
+{% extends "events/base.html" %}
+{% block content %}
+<div class="row">
+  <div class="col-md-8">
+    <h2>{{ event.title }}</h2>
+    <p><strong>Date:</strong> {{ event.date }}</p>
+    <p><strong>Organizer:</strong> {{ event.organizer.username }}</p>
+    <p>{{ event.description }}</p>
+    {% if event.image %}
+      <img src="{{ event.image.url }}" class="img-fluid" alt="Poster">
+    {% endif %}
+    <hr>
+    {% if user.is_authenticated %}
+      <form method="post" action="{% url 'events:toggle_register' event.pk %}">
+        {% csrf_token %}
+        {% if is_registered %}
+          <button class="btn btn-danger">Unregister</button>
+        {% else %}
+          <button class="btn btn-success">Register</button>
+        {% endif %}
+      </form>
+    {% else %}
+      <p><a href="{% url 'login' %}?next={{ request.path }}">Login</a> to register</p>
+    {% endif %}
+  </div>
+
+  <div class="col-md-4">
+    <h5>Details</h5>
+    <p>Attendees: {{ event.registered_count }}</p>
+
+    {% if request.user == event.organizer %}
+      <hr>
+      <a class="btn btn-outline-primary" href="{% url 'events:edit' event.pk %}">Edit</a>
+      <a class="btn btn-outline-danger" href="{% url 'events:delete' event.pk %}">Delete</a>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}
